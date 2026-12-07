@@ -1,11 +1,63 @@
 {
-  "updated_at": "2026-12-07 05:12:01",
+  "updated_at": "2026-12-07 11:04:07",
   "breed": "省级生猪均价（未区分品种）",
   "unit": "元/公斤",
-  "average": 9.65,
+  "average": 9.59,
   "count": 28,
   "source": "搜猪网 / AKShare",
   "provinces": [
+    {
+      "province": "黑龙江",
+      "price": 9.4
+    },
+    {
+      "province": "河北",
+      "price": 9.15
+    },
+    {
+      "province": "山西",
+      "price": 9.2
+    },
+    {
+      "province": "河南",
+      "price": 9.25
+    },
+    {
+      "province": "山东",
+      "price": 9.25
+    },
+    {
+      "province": "宁夏",
+      "price": 9.3
+    },
+    {
+      "province": "陕西",
+      "price": 9.2
+    },
+    {
+      "province": "甘肃",
+      "price": 9.4
+    },
+    {
+      "province": "湖北",
+      "price": 9.5
+    },
+    {
+      "province": "湖南",
+      "price": 9.6
+    },
+    {
+      "province": "江西",
+      "price": 10.0
+    },
+    {
+      "province": "江苏",
+      "price": 9.5
+    },
+    {
+      "province": "安徽",
+      "price": 9.5
+    },
     {
       "province": "北京",
       "price": 12.0
@@ -15,20 +67,8 @@
       "price": 8.4
     },
     {
-      "province": "河北",
-      "price": 9.3
-    },
-    {
-      "province": "山西",
-      "price": 9.4
-    },
-    {
       "province": "内蒙古",
       "price": 9.0
-    },
-    {
-      "province": "黑龙江",
-      "price": 9.4
     },
     {
       "province": "辽宁",
@@ -47,34 +87,6 @@
       "price": 10.0
     },
     {
-      "province": "江苏",
-      "price": 9.8
-    },
-    {
-      "province": "山东",
-      "price": 9.4
-    },
-    {
-      "province": "安徽",
-      "price": 9.8
-    },
-    {
-      "province": "江西",
-      "price": 10.2
-    },
-    {
-      "province": "湖北",
-      "price": 9.5
-    },
-    {
-      "province": "河南",
-      "price": 9.2
-    },
-    {
-      "province": "湖南",
-      "price": 9.6
-    },
-    {
       "province": "广东",
       "price": 10.4
     },
@@ -87,20 +99,8 @@
       "price": 10.8
     },
     {
-      "province": "陕西",
-      "price": 9.4
-    },
-    {
-      "province": "甘肃",
-      "price": 9.4
-    },
-    {
       "province": "新疆",
       "price": 8.4
-    },
-    {
-      "province": "宁夏",
-      "price": 9.4
     },
     {
       "province": "重庆",
