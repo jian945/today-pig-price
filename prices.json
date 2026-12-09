@@ -1,11 +1,59 @@
 {
-  "updated_at": "2026-12-09 00:21:20",
+  "updated_at": "2026-12-09 10:20:19",
   "breed": "省级生猪均价（未区分品种）",
   "unit": "元/公斤",
-  "average": 9.52,
+  "average": 9.51,
   "count": 28,
   "source": "搜猪网 / AKShare",
   "provinces": [
+    {
+      "province": "山西",
+      "price": 9.07
+    },
+    {
+      "province": "河南",
+      "price": 9.15
+    },
+    {
+      "province": "宁夏",
+      "price": 8.8
+    },
+    {
+      "province": "新疆",
+      "price": 8.4
+    },
+    {
+      "province": "陕西",
+      "price": 9.0
+    },
+    {
+      "province": "湖北",
+      "price": 9.07
+    },
+    {
+      "province": "湖南",
+      "price": 9.8
+    },
+    {
+      "province": "辽宁",
+      "price": 9.0
+    },
+    {
+      "province": "吉林",
+      "price": 8.97
+    },
+    {
+      "province": "黑龙江",
+      "price": 9.2
+    },
+    {
+      "province": "江西",
+      "price": 10.0
+    },
+    {
+      "province": "内蒙古",
+      "price": 9.0
+    },
     {
       "province": "北京",
       "price": 12.0
@@ -17,26 +65,6 @@
     {
       "province": "河北",
       "price": 9.24
-    },
-    {
-      "province": "山西",
-      "price": 8.96
-    },
-    {
-      "province": "内蒙古",
-      "price": 8.9
-    },
-    {
-      "province": "黑龙江",
-      "price": 9.18
-    },
-    {
-      "province": "辽宁",
-      "price": 9.04
-    },
-    {
-      "province": "吉林",
-      "price": 9.04
     },
     {
       "province": "福建",
@@ -59,22 +87,6 @@
       "price": 9.6
     },
     {
-      "province": "江西",
-      "price": 10.0
-    },
-    {
-      "province": "湖北",
-      "price": 9.6
-    },
-    {
-      "province": "河南",
-      "price": 9.05
-    },
-    {
-      "province": "湖南",
-      "price": 9.4
-    },
-    {
       "province": "广东",
       "price": 10.2
     },
@@ -87,19 +99,7 @@
       "price": 10.8
     },
     {
-      "province": "陕西",
-      "price": 9.0
-    },
-    {
       "province": "甘肃",
-      "price": 9.2
-    },
-    {
-      "province": "新疆",
-      "price": 8.4
-    },
-    {
-      "province": "宁夏",
       "price": 9.2
     },
     {
