@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 12:27:45",
+  "updated_at": "2026-12-18 18:59:44",
   "breed": "省级生猪均价（未区分品种）",
   "unit": "元/公斤",
-  "average": 9.51,
+  "average": 9.5,
   "count": 28,
   "source": "搜猪网 / AKShare",
   "provinces": [
     {
       "province": "黑龙江",
-      "price": 9.17
+      "price": 9.18
     },
     {
       "province": "河北",
@@ -16,7 +16,7 @@
     },
     {
       "province": "山西",
-      "price": 9.33
+      "price": 9.14
     },
     {
       "province": "河南",
@@ -24,7 +24,7 @@
     },
     {
       "province": "山东",
-      "price": 9.57
+      "price": 9.52
     },
     {
       "province": "宁夏",
@@ -36,7 +36,7 @@
     },
     {
       "province": "陕西",
-      "price": 9.6
+      "price": 9.53
     },
     {
       "province": "甘肃",
@@ -48,7 +48,7 @@
     },
     {
       "province": "湖南",
-      "price": 9.5
+      "price": 9.4
     },
     {
       "province": "江西",
@@ -60,7 +60,7 @@
     },
     {
       "province": "辽宁",
-      "price": 9.05
+      "price": 9.03
     },
     {
       "province": "安徽",
@@ -84,7 +84,7 @@
     },
     {
       "province": "吉林",
-      "price": 8.84
+      "price": 8.91
     },
     {
       "province": "内蒙古",
@@ -96,7 +96,7 @@
     },
     {
       "province": "云南",
-      "price": 9.6
+      "price": 9.8
     },
     {
       "province": "贵州",
